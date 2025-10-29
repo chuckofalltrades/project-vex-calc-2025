@@ -1,4 +1,8 @@
 # Changelog
+# Changelog
+
+## v1.4b (2025-10-29)
+- Added PWA install support (manifest, service worker, icons)
 
 ## v1.3b (2025-10-29)
 - Added images
