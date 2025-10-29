@@ -1,8 +1,9 @@
 # Changelog
-# Changelog
 
 ## v1.4b (2025-10-29)
 - Added PWA install support (manifest, service worker, icons)
+### v1.4.1b (2025-10-29)
+- Fixed menu bar color when using PWA
 
 ## v1.3b (2025-10-29)
 - Added images
