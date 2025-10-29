@@ -1,0 +1,19 @@
+# Changelog
+
+## v1.3b (2025-10-29)
+- Added images
+
+## v1.2b (2025-10-29)
+- Fixed issue where multiple taps triggers browser zoom
+- Fixed padding on reset button
+
+## v1.1b (2025-10-29)
+- Added light/dark mode toggle
+
+## v1.0b (2025-10-29)
+- Math should now work as expected based on official rules.
+- Calling this 1.0, but still beta
+
+## v0.1b (2025-10-28)
+- Initial UI built
+- Math is just all +1 currently
