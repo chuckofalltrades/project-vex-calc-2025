@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0 (2025-11-13)
+- Testing successful, calling this out of beta
+- Removed banner and updated version
+- Doing this from my phone, which feels very wrong but seems to be working.
+
 ## v1.4b (2025-10-29)
 - Added PWA install support (manifest, service worker, icons)
 ### v1.4.1b (2025-10-29)
